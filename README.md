@@ -1,5 +1,7 @@
 # Ternary Cantor quotients: more representations, infinitely many exceptions
 
+Contact email: <yuzhakovtimofei@gmail.com>
+
 **Timofei Iuzhakov** · Research preprint · **Version 3.0.0 — 12 November 2026**
 
 **Which integers are ratios of two positive integers whose base-3 digits are all 0 or 1? This paper proves a stronger power lower bound for how many integers have such a representation, and proves an explicit infinite family of exceptions proposed by Bai, Meleshko, Riasat and Shallit.**
