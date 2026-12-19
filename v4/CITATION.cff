@@ -20,6 +20,7 @@ keywords:
 - Hausdorff dimension
 - OEIS A339636
 - universal representations
+doi: 10.5281/zenodo.25409432
 preferred-citation:
   type: unpublished
   authors:
@@ -28,5 +29,6 @@ preferred-citation:
   title: 'Integer quotients of ternary Cantor numbers: linear growth and oscillation in Lagarias''s Problem 1.10'
   version: 4.0.0
   year: 2026
-  url: https://ppadfoot.github.io/lagarias-ternary-quotients/
+  url: https://doi.org/10.5281/zenodo.25409432
   notes: Preprint, version 4.0.0, dated 19 December 2026.
+  doi: 10.5281/zenodo.25409432

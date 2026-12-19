@@ -2,7 +2,7 @@
 
 **Timofei Iuzhakov** · Research preprint · **v4.0.0** · 19 December 2026 · [Contact](mailto:yuzhakovtimofei@gmail.com)
 
-[**Read the paper (PDF, 22 pages)**](ternary-cantor-quotients-v4.pdf) · [Article and abstract](https://ppadfoot.github.io/lagarias-ternary-quotients/) · [LaTeX](ternary_cantor_quotients.tex) · [Python checks](checks/) · [Verification log](verification.txt) · [BibTeX](CITATION.bib) · [Author website](https://ppadfoot.github.io/)
+[**Read the paper (PDF, 22 pages)**](ternary-cantor-quotients-v4.pdf) · [DOI 10.5281/zenodo.25409432](https://doi.org/10.5281/zenodo.25409432) · [Article and abstract](https://ppadfoot.github.io/lagarias-ternary-quotients/) · [LaTeX](ternary_cantor_quotients.tex) · [Python checks](checks/) · [Verification log](verification.txt) · [BibTeX](CITATION.bib) · [Author website](https://ppadfoot.github.io/)
 
 **Which positive integers are quotients of two sums of distinct powers of three?** The number up to $X$ grows linearly. Their proportion has no limit. This gives the order of growth in [Problem 1.10 of Jeffrey C. Lagarias, *Ternary expansions of powers of 2*](https://doi.org/10.1112/jlms/jdn080), numbered Problem 1 in the [arXiv version](https://arxiv.org/abs/math/0512006).
 
@@ -80,7 +80,8 @@ pdflatex -halt-on-error ternary_cantor_quotients.tex
   year    = {2026},
   month   = dec,
   note    = {Preprint, version 4.0.0, 19 December 2026},
-  url     = {https://ppadfoot.github.io/lagarias-ternary-quotients/},
+  doi     = {10.5281/zenodo.25409432},
+  url     = {https://doi.org/10.5281/zenodo.25409432},
   keywords = {Cantor integers, ternary expansions, natural density, 3-adic Cantor set}
 }
 ~~~

@@ -2,7 +2,7 @@
 
 **Timofei Iuzhakov · Current preprint v4.0.0 · 19 December 2026** · [Contact](mailto:yuzhakovtimofei@gmail.com)
 
-[**Read version 4 (PDF)**](v4/ternary-cantor-quotients-v4.pdf) · [Article and abstract](https://ppadfoot.github.io/lagarias-ternary-quotients/) · [Source and Python checks](https://github.com/ppadfoot/ternary-cantor-quotients/tree/main/v4) · [BibTeX](CITATION.bib) · [Verification log](v4/verification.txt)
+[**Read version 4 (PDF)**](v4/ternary-cantor-quotients-v4.pdf) · [DOI 10.5281/zenodo.25409432](https://doi.org/10.5281/zenodo.25409432) · [Article and abstract](https://ppadfoot.github.io/lagarias-ternary-quotients/) · [Source and Python checks](https://github.com/ppadfoot/lagarias-ternary-quotients) · [BibTeX](CITATION.bib) · [Verification log](v4/verification.txt)
 
 The number of integer quotients of sums of distinct powers of three grows linearly. Their proportion oscillates by at least 1/12. This gives the order of growth in [Lagarias's Problem 1.10](https://doi.org/10.1112/jlms/jdn080). Version 4 proves an exact criterion on the first interval at every scale and classifies local and universal representations of $3^n+3^k-2$ for all $n>k\ge1$.
 
@@ -23,7 +23,8 @@ The original source directories outside `v4/` and the [v1–v3 releases](https:/
   year    = {2026},
   month   = dec,
   note    = {Preprint, version 4.0.0, 19 December 2026},
-  url     = {https://ppadfoot.github.io/lagarias-ternary-quotients/},
+  doi     = {10.5281/zenodo.25409432},
+  url     = {https://doi.org/10.5281/zenodo.25409432},
   keywords = {Cantor integers, ternary expansions, natural density, 3-adic Cantor set}
 }
 ~~~
